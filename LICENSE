@@ -1,0 +1,40 @@
+DesktopWorlds - End-User Licence
+
+Copyright (c) 2026 xaver-dev. All rights reserved.
+
+DesktopWorlds is proprietary software. You are granted a personal, free of
+charge, non-exclusive and non-transferable licence to run this copy on your own
+devices and to change its settings for your own use. No other right is granted.
+
+You may not:
+
+  1. copy, publish, share, sell, rent, lend or otherwise distribute the
+     software, in whole or in part - point people to the official download
+     page instead;
+  2. modify or translate it, or create works based on it;
+  3. decompile, disassemble, unpack or otherwise reverse engineer it, or try
+     to extract its source code, except where applicable law expressly
+     permits this despite this restriction;
+  4. use the software, or anything it produces, for commercial purposes;
+  5. remove or alter this notice or any copyright notice.
+
+The software fetches map, elevation, land-cover, imagery and weather data from
+third parties while it runs. That data remains subject to its providers'
+terms, which are named in the settings menu; this licence grants no rights to
+it. Third-party components contained in the software are listed with their
+licences in THIRD-PARTY-NOTICES.txt.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+Kurzfassung (unverbindlich, es gilt der englische Text):
+Diese Kopie auf eigenen Geräten nutzen und ihre Einstellungen ändern - ja.
+Kopieren, weitergeben, verkaufen, verändern, entpacken oder zurückentwickeln
+und gewerblich nutzen - nein. Die zur Laufzeit geladenen Kartendaten
+unterliegen den Bedingungen ihrer Anbieter.
