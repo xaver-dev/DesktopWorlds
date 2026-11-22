@@ -4,9 +4,14 @@ Living 3D worlds as your Windows desktop: a planet with its moons, or a
 miniature town built from any address — with traffic, people, weather and the
 time of day. Your folders and programs become part of the scene.
 
-![A town as the desktop](images/town.jpg)
+![Rome with the Colosseum as the desktop](images/rome.jpg)
+
+![Paris with the Eiffel Tower](images/paris.jpg)
 
 ![The planet](images/planet.jpg)
+
+**Trailer (20 s):** [English](https://github.com/xaver-dev/DesktopWorlds/releases/latest/download/DesktopWorlds-trailer-en.mp4) ·
+[Deutsch](https://github.com/xaver-dev/DesktopWorlds/releases/latest/download/DesktopWorlds-trailer-de.mp4)
 
 ## Download
 
@@ -24,7 +29,10 @@ Windows can refuse to start it at all.
 
 Free to use, all rights reserved — see [LICENSE](LICENSE). Map data
 © OpenStreetMap contributors; all data sources are named in the app's
-settings.
+settings. The landmarks, cars, lamps and people are free 3D models by other
+authors (CC0 and CC BY 3.0); who made them, where they come from and what was
+changed is in `CREDITS-3D-MODELS.txt` in the download. Trailer music:
+"A Legend Will Rise (Orchestral)" by CodeManu (CC0).
 
 ---
 
@@ -33,4 +41,7 @@ ZIP-Datei laden, entpacken und `DesktopWorlds.exe` starten. Das Zahnrad oben
 rechts öffnet die Einstellungen, beendet wird über das Symbol im Infobereich.
 Die App ist noch nicht signiert: Windows kann vor einem unbekannten Herausgeber
 warnen, und mit aktivem Smart App Control den Start ganz verweigern.
-Kostenlos nutzbar, alle Rechte vorbehalten.
+Kostenlos nutzbar, alle Rechte vorbehalten. Die 3D-Modelle (Wahrzeichen,
+Autos, Laternen, Menschen) stammen von anderen Autorinnen und Autoren (CC0 und
+CC BY 3.0); Namen, Quellen und Änderungen stehen in `CREDITS-3D-MODELS.txt` im
+Download.
