@@ -10,12 +10,12 @@ time of day. Your folders and programs become part of the scene.
 
 ![The planet](images/planet.jpg)
 
-**Trailer (20 s):** [English](https://github.com/xaver-dev/DesktopWorlds/releases/latest/download/DesktopWorlds-trailer-en.mp4) ·
-[Deutsch](https://github.com/xaver-dev/DesktopWorlds/releases/latest/download/DesktopWorlds-trailer-de.mp4)
+**Trailer (20 s):** [English](https://github.com/xaver-dev/DesktopWorlds/releases/download/v1.0.0/DesktopWorlds-trailer-en.mp4) ·
+[Deutsch](https://github.com/xaver-dev/DesktopWorlds/releases/download/v1.0.0/DesktopWorlds-trailer-de.mp4)
 
 ## Download
 
-1. Download `DesktopWorlds-1.0.0-win-x64.zip` from **Releases**.
+1. Download `DesktopWorlds-1.1.0-win-x64.zip` from **Releases**.
 2. Unzip it anywhere and start `DesktopWorlds.exe`.
 3. The gear in the top right corner opens the settings. The app is closed from
    its icon in the notification area of the taskbar.
@@ -24,6 +24,16 @@ Windows 10 or 11, 64-bit. Building a town needs an internet connection.
 The app is not code-signed yet. Windows may say the publisher is unknown —
 choose *More info* → *Run anyway*. On PCs with Smart App Control switched on,
 Windows can refuse to start it at all.
+
+## New in 1.1
+
+- **Real gardens:** sheds, pools and terraces read from the aerial photo.
+- **Waves** on seas, lakes and rivers, with ripples and glints of the sun.
+- **Streets** follow the terrain, footpaths stay off the carriageway, and
+  bridges no longer show gaps between their lanes.
+- **Grass** that moves in the wind, regional wall colours, greener green areas.
+- **Bus shelters** with their roof on posts; doors of buses, trams and trains
+  lie flat on the body.
 
 ## Licence
 
@@ -39,6 +49,9 @@ changed is in `CREDITS-3D-MODELS.txt` in the download. Trailer music:
 **Deutsch:** Lebendige 3D-Welten als Windows-Desktop. Unter **Releases** die
 ZIP-Datei laden, entpacken und `DesktopWorlds.exe` starten. Das Zahnrad oben
 rechts öffnet die Einstellungen, beendet wird über das Symbol im Infobereich.
+Neu in 1.1: echte Gärten nach Luftbild, Wellen auf Meer, Seen und Flüssen,
+Straßen folgen dem Gelände, Brücken ohne Lücken, Gras im Wind, regionale
+Wandfarben, Haltestellen mit Dach auf Pfosten und anliegende Fahrzeugtüren.
 Die App ist noch nicht signiert: Windows kann vor einem unbekannten Herausgeber
 warnen, und mit aktivem Smart App Control den Start ganz verweigern.
 Kostenlos nutzbar, alle Rechte vorbehalten. Die 3D-Modelle (Wahrzeichen,
