@@ -4,14 +4,17 @@ Living 3D worlds as your Windows desktop: a planet with its moons, or a
 miniature town built from any address — with traffic, people, weather and the
 time of day. Your folders and programs become part of the scene.
 
-![Rome with the Colosseum as the desktop](images/rome.jpg)
+![Sydney with the Opera House and the Harbour Bridge as the desktop](images/sydney-opera-house.jpg)
 
-![Paris with the Eiffel Tower](images/paris.jpg)
+**Trailer** (38 s, with music: turn the sound on in the player)
+
+https://github.com/user-attachments/assets/f859ef88-8b7d-4f56-826c-4b3cb8b12cc8
+
+<img src="images/paris-eiffel-tower.jpg" width="49%" alt="Paris with the Eiffel Tower"> <img src="images/rome-colosseum.jpg" width="49%" alt="Rome with the Colosseum">
+<img src="images/london-tower-bridge.jpg" width="49%" alt="London with Tower Bridge"> <img src="images/agra-taj-mahal.jpg" width="49%" alt="Agra with the Taj Mahal">
+<img src="images/lisbon-dusk.jpg" width="49%" alt="Lisbon at dusk"> <img src="images/amsterdam-dusk.jpg" width="49%" alt="Amsterdam at dusk">
 
 ![The planet](images/planet.jpg)
-
-**Trailer (20 s):** [English](https://github.com/xaver-dev/DesktopWorlds/releases/download/v1.0.0/DesktopWorlds-trailer-en.mp4) ·
-[Deutsch](https://github.com/xaver-dev/DesktopWorlds/releases/download/v1.0.0/DesktopWorlds-trailer-de.mp4)
 
 ## Download
 
@@ -58,3 +61,7 @@ Kostenlos nutzbar, alle Rechte vorbehalten. Die 3D-Modelle (Wahrzeichen,
 Autos, Laternen, Menschen) stammen von anderen Autorinnen und Autoren (CC0 und
 CC BY 3.0); Namen, Quellen und Änderungen stehen in `CREDITS-3D-MODELS.txt` im
 Download.
+
+Trailer auf Deutsch:
+
+https://github.com/user-attachments/assets/1a3ed6cf-843b-43ca-bec9-d15428b1ee9a
