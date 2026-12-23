@@ -8,7 +8,7 @@ time of day. Your folders and programs become part of the scene.
 
 **Trailer** (38 s, with music: turn the sound on in the player)
 
-https://github.com/user-attachments/assets/f859ef88-8b7d-4f56-826c-4b3cb8b12cc8
+https://github.com/user-attachments/assets/afd83e86-0d72-4ede-957a-8ad457bb8e2f
 
 <img src="images/paris-eiffel-tower.jpg" width="49%" alt="Paris with the Eiffel Tower"> <img src="images/rome-colosseum.jpg" width="49%" alt="Rome with the Colosseum">
 <img src="images/london-tower-bridge.jpg" width="49%" alt="London with Tower Bridge"> <img src="images/agra-taj-mahal.jpg" width="49%" alt="Agra with the Taj Mahal">
@@ -64,4 +64,4 @@ Download.
 
 Trailer auf Deutsch:
 
-https://github.com/user-attachments/assets/1a3ed6cf-843b-43ca-bec9-d15428b1ee9a
+https://github.com/user-attachments/assets/2cf98e09-2e57-4ea3-b6a6-01c58624257f
