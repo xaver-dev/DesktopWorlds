@@ -30,13 +30,27 @@ Windows can refuse to start it at all.
 
 ## New in 1.1
 
-- **Real gardens:** sheds, pools and terraces read from the aerial photo.
-- **Waves** on seas, lakes and rivers, with ripples and glints of the sun.
-- **Streets** follow the terrain, footpaths stay off the carriageway, and
-  bridges no longer show gaps between their lanes.
-- **Grass** that moves in the wind, regional wall colours, greener green areas.
-- **Bus shelters** with their roof on posts; doors of buses, trams and trains
-  lie flat on the body.
+- **People** wear real clothes by weather and season, keep to the pavements
+  and walk round houses and parked cars.
+- **Night:** windows light up as they do in a real city, and famous landmarks
+  are floodlit.
+- **Boats** with proper hulls, from sailing yachts to houseboats, moored at the
+  real marinas and piers; **waves** on seas, lakes and rivers.
+- **Streets** follow the terrain and are as wide as the houses leave room for;
+  bends, junctions, ramps and bridges join without gaps.
+- **Houses:** churches with a nave and a steeple, gateways through buildings,
+  wall colours that suit the town.
+- **Monuments:** statues, columns and arches stand as monuments instead of plain
+  blocks.
+- **Real gardens:** sheds, pools and terraces read from the aerial photo, and
+  grass that moves in the wind.
+- **Stations and stops:** elevated stations on posts above the street, bus
+  shelters with their roof on posts.
+- **Faster and leaner:** dense cities such as Paris are built up to three times
+  as fast and need far less graphics memory; changing the place no longer
+  freezes the picture.
+
+The full list is in the [notes of the 1.1.0 release](../../releases/tag/v1.1.0).
 
 ## Licence
 
