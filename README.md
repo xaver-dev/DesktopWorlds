@@ -16,6 +16,10 @@ https://github.com/user-attachments/assets/afd83e86-0d72-4ede-957a-8ad457bb8e2f
 
 ![The planet](images/planet.jpg)
 
+A preview of the reworked planet world, not yet part of version 1.1.0:
+
+<img src="images/planet-moons.jpg" width="49%" alt="The reworked planet with its ring; folders and programs circle it as moons"> <img src="images/planet-asteroids.jpg" width="49%" alt="The same planet in blue, with asteroids as folders and satellites as programs">
+
 ## Download
 
 1. Download `DesktopWorlds-1.1.0-win-x64.zip` from **Releases**.
