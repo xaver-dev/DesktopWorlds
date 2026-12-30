@@ -14,8 +14,6 @@ https://github.com/user-attachments/assets/afd83e86-0d72-4ede-957a-8ad457bb8e2f
 <img src="images/london-tower-bridge.jpg" width="49%" alt="London with Tower Bridge"> <img src="images/agra-taj-mahal.jpg" width="49%" alt="Agra with the Taj Mahal">
 <img src="images/lisbon-dusk.jpg" width="49%" alt="Lisbon at dusk"> <img src="images/amsterdam-dusk.jpg" width="49%" alt="Amsterdam at dusk">
 
-![The planet](images/planet.jpg)
-
 A preview of the reworked planet world, not yet part of version 1.1.0:
 
 ![The reworked planet with its ring; folders and programs circle it as moons](images/planet-moons.jpg)
